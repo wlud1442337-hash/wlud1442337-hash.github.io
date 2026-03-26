@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>神秘星盤運勢占卜</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>✨ 星象引路 運勢占卜 ✨</h1>
+            <p>集中精神，在心中默念你關心的事情，然後點擊按鈕抽取今天的專屬運勢指南。</p>
+        </header>
+
+        <main>
+            <!-- 占卜進入區塊 -->
+            <div id="draw-section" class="active">
+                <div class="crystal-ball">🔮</div>
+                <button id="draw-btn" class="magic-btn">開始占卜</button>
+            </div>
+
+            <!-- 占卜結果區塊 -->
+            <div id="result-section" class="hidden">
+                <div class="result-card">
+                    <h2 id="result-type">大吉</h2>
+                    <div class="result-details">
+                        <div class="detail-item">
+                            <span class="icon">💼 工作：</span>
+                            <span id="result-work" class="text"></span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="icon">📚 學業：</span>
+                            <span id="result-study" class="text"></span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="icon">❤️ 愛情：</span>
+                            <span id="result-love" class="text"></span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="icon">💰 金錢：</span>
+                            <span id="result-wealth" class="text"></span>
+                        </div>
+                    </div>
+                    <p id="result-closing" class="closing-text"></p>
+                </div>
+                <button id="redraw-btn" class="magic-btn outline">再占卜一次</button>
+            </div>
+        </main>
+        
+        <footer>
+            <p>© 2026 神秘占卜小屋 | 只為帶來一點生活樂趣</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
